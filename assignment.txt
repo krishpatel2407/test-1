@@ -1,0 +1,6 @@
+What I Learned About GitHub
+
+1. A repository is used to store project files.
+2. A branch helps us work separately.
+3. A pull request is used to merge changes.
+4. GitHub helps developers collaborate.
